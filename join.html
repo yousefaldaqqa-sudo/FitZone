@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fit Zone — Enter your info</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main"><a href="hhome.html">Home</a><a href="membership.html"><span class="offer-tag">Special offer</span>Membership</a><a href="classes.html">Classes</a><a href="booking.html">My booking</a></nav>
+    <a href="hhome.html" class="logo" aria-label="Fit Zone home"><svg viewBox="0 0 44 40" aria-hidden="true"><path fill="#d2ee85" d="M4 14c-3 4-2 11 2 15l5 4c3 2 7 1 9-2l3-5-8-8 3-4c-2-3-6-3-9-2l-5 2z"/><path fill="#d2ee85" d="M22 22l8-12h12l-6 9-8 12-6-9z"/></svg><div class="logo-text"><span class="fit">Fit</span><span>Zone</span></div></a></header>
+
+  <main>
+    <h1 class="page-title">Enter your info</h1>
+    <form class="info-form" action="#" method="post">
+      <div class="field">
+        <label for="name">Full name</label>
+        <input id="name" name="name" type="text" placeholder="Enter full name" autocomplete="name" required>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="phone">Phone number</label>
+          <input id="phone" name="phone" type="tel" placeholder="Enter phone number" autocomplete="tel" required>
+        </div>
+        <div class="field">
+          <label for="age">Age</label>
+          <input id="age" name="age" type="number" min="10" max="100" placeholder="Enter age" required>
+          <fieldset class="pay-methods">
+  <legend>Payment method</legend>
+  <label class="radio"><input type="radio" name="payment" value="card" checked>Visa</label>
+  <label class="radio"><input type="radio" name="payment" value="paypal">Cliq</label>
+  <label class="radio"><input type="radio" name="payment" value="cash">Cash</label>
+</fieldset>
+        </div>
+      </div>
+      <div class="form-actions">
+        <a href="membership.html" class="btn-ghost">Cancel</a>
+        <button type="submit" class="btn-save">Save subscription</button>
+      </div>
+    </form>
+  </main>
+</body>
+</html>
